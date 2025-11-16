@@ -1,0 +1,12 @@
+# Ignore virtual environment folder
+venv/
+
+# Ignore environment variables file (sensitive info)
+.env
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore VS Code workspace settings
+.vscode/

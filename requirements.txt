@@ -1,0 +1,8 @@
+Flask               # Core web framework
+Flask_SQLAlchemy    # ORM for database interactions
+psycopg2-binary     # PostgreSQL adapter
+python-dotenv       # Load .env variables
+pytest              # Testing framework
+mypy                # Type checking
+black               # Code formatter
+isort               # Auto-sort imports
